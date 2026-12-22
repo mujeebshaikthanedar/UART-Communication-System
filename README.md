@@ -70,4 +70,4 @@ gtkwave uart_loopback.vcd
 - Testbench development and waveform analysis
 
 ## Author
-ECE Undergraduate Student
+Shaik Thanedar Mujeeb
